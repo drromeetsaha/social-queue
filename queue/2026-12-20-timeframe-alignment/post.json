@@ -1,0 +1,25 @@
+{
+  "type": "carousel",
+  "files": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png"
+  ],
+  "caption": "Open the weekly and it looks like an uptrend. Open the daily and it's pulling back. Open the hourly and it looks like it's falling.\n\nAll three can be true at once. It's the same price, zoomed in by different amounts. The trouble starts when you read only one zoom.\n\nWhat helps is reading top-down:\n1. Higher timeframe: what's the direction?\n2. Middle timeframe: where is price inside that move?\n3. Lower timeframe: what's the detail right now?\n\nA common rule of thumb is that each step is about 4 to 6 times smaller, like weekly, daily, hourly.\n\nThe mistake I see most is switching timeframes until one of them agrees with you. Pick your three before you open the chart and stick with them.\n\nSave this, and send it to the friend who keeps flipping between the 5 minute and the daily.\n\n#timeframes #priceaction #technicalanalysis #chartreading #tradingprocess",
+  "publish_at": "2026-12-20 20:00",
+  "platforms": [
+    "facebook",
+    "instagram"
+  ],
+  "alt": [
+    "Cover: One chart. Three timeframes. Three different stories. Three drawn line charts: weekly looks up, daily pulling back, hourly looks down",
+    "Slide 2: all three can be true at once, weekly uptrend, daily pullback inside it, hourly fall inside that",
+    "Slide 3: step diagram for reading top-down: higher timeframe for direction, middle for where price is in the move, lower for detail",
+    "Slide 4: comparison of what it means when timeframes agree and when they disagree",
+    "Slide 5: the common mistake, switching timeframes in a loop until one agrees with you",
+    "Slide 6: checklist of three questions to decide before reading any chart; bigger timeframe first"
+  ]
+}
