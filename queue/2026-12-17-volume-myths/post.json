@@ -1,0 +1,27 @@
+{
+  "type": "carousel",
+  "files": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png",
+    "7.png"
+  ],
+  "caption": "Volume tells you how much trading happened. It doesn't tell you who won.\n\nEvery share bought was also sold by someone. So a big volume bar means a lot of activity at those prices, not a crowd of buyers.\n\n4 myths I see a lot:\n1. Big volume means buyers are in control.\n2. A breakout without huge volume is fake.\n3. Low volume means nothing is happening.\n4. A fixed number like 5 lakh shares is \"high\".\n\nWhat helps more is reading volume next to price. Where is price? How does volume compare with its own recent average? Where did the candle close?\n\nTreat volume as context. It adds a bit of evidence or takes some away, that's all.\n\nSave this for your next chart study, or send it to a friend who stares at volume bars.\n\n#volume #priceaction #technicalanalysis #chartreading #stockmarketindia",
+  "publish_at": "2026-12-17 20:00",
+  "platforms": [
+    "facebook",
+    "instagram"
+  ],
+  "alt": [
+    "Cover: Most people read volume wrong. 4 common myths, and what volume really tells you. A drawn candle chart with volume bars and an average line",
+    "Slide 2: volume is how many shares changed hands; every share bought was also sold, so high volume means more activity, not more buyers",
+    "Slide 3: Myth, big volume means buyers are in control. Fact, every trade has a buyer and a seller; where the candle closed says more",
+    "Slide 4: Myth, a breakout without huge volume is fake. Fact, above-average volume adds weight, lower volume just gives less evidence",
+    "Slide 5: Myth, low volume means nothing is happening. Fact, quiet volume means different things in a pause and in a rally",
+    "Slide 6: Myth, 5 lakh shares is high volume. Fact, compare volume with the same chart's own recent average",
+    "Slide 7: checklist of 3 questions before reading volume: where is price, compared to what, where did it close. Volume is context, not a signal"
+  ]
+}
