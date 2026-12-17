@@ -1,0 +1,25 @@
+{
+  "type": "carousel",
+  "files": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png"
+  ],
+  "caption": "A breakout can look great for one candle and be gone by the next.\n\nThat's a false breakout. Price pokes out of a range, then closes back inside. Anyone who chased it is now on the wrong side.\n\n5 checks I'd run before trusting one:\n1. Did it close outside the range, or only wick outside?\n2. Was volume above its own recent average?\n3. Did the next candle or two carry on, or stall?\n4. If price came back to the old range high, did it hold?\n5. Does the higher timeframe point the same way?\n\nNone of this makes a breakout safe. It can pass all five and still fail. The checks just give you more evidence, so keep every trade small enough that a failure doesn't hurt.\n\nSlide 5 is the checklist. Save it for the next time a chart looks too good.\n\nWhich check do you skip most often?\n\n#breakout #priceaction #technicalanalysis #chartreading #tradingpsychology",
+  "publish_at": "2026-12-19 20:00",
+  "platforms": [
+    "facebook",
+    "instagram"
+  ],
+  "alt": [
+    "Cover: 5 checks before you trust a breakout, with a drawn chart where price pokes above a range and closes back inside",
+    "Slide 2: what a false breakout is, a drawn range with price poking out and closing back inside",
+    "Slide 3: check 1, two drawn candles, one with only a wick above the range high and one that closes above it",
+    "Slide 4: checks 2 to 5 as four cards: volume, follow-through, retest, bigger picture",
+    "Slide 5: breakout checklist with five tick boxes",
+    "Slide 6: the limit, a breakout can pass all five and still fail; keep each trade small enough that a failure doesn't hurt"
+  ]
+}
