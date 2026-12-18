@@ -1,0 +1,15 @@
+{
+  "type": "reel",
+  "files": [
+    "ma-context.mp4"
+  ],
+  "caption": "A moving average is not a signal. It's just a rough picture of recent price.\n\nA lot of people treat a crossover like a switch: above means good, below means bad. That works only when the chart is already trending cleanly.\n\nWhat a moving average actually helps you see:\n1. In a trend, the slope shows the drift and the gap shows when price has stretched far ahead of recent action.\n2. In a sideways range, the line goes flat and price slices through it over and over. Crossovers there are mostly noise.\n\nNo magic period fixes a flat chart. Read the price structure first, then use the moving average as context.\n\nSave this for your next chart study, and send it to someone who chases every crossover.\n\n#movingaverages #priceaction #technicalanalysis #chartreading #stockmarketindia",
+  "publish_at": "2026-12-21 08:30",
+  "platforms": [
+    "facebook",
+    "instagram"
+  ],
+  "alt": [
+    "Animated drawn charts: a rising price curve with a sloping moving average showing slope and stretch, then a flat moving average in a sideways range with repeated whipsaw crosses, and a 3-question checklist"
+  ]
+}
