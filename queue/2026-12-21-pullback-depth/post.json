@@ -1,0 +1,25 @@
+{
+  "type": "carousel",
+  "files": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png"
+  ],
+  "caption": "Not every dip in an uptrend means the same thing.\n\nPrice rarely goes straight up. After a push, some people book profit and price pulls back. How far it dips tells you a bit about how the move is behaving.\n\n1. Shallow pullback: price gives back only a small part of the last push, stays well above the old swing low, and often cools off on quieter volume. Buyers are still stepping in early.\n2. Deep pullback: price gives back most of the last push and drifts close to the old swing low, often on wider down bars. The trend isn't broken yet, but it's working harder.\n\nDepth is a clue, not a rule. A shallow dip can still fail, and a deep dip can still recover. Compare the dip to the push right before it, and check if the prior swing low still holds.\n\nSave this for your next chart study. Which do you find harder to read, shallow dips or deep ones?\n\n#pullback #priceaction #technicalanalysis #chartreading #tradingprocess",
+  "publish_at": "2026-12-21 20:00",
+  "platforms": [
+    "facebook",
+    "instagram"
+  ],
+  "alt": [
+    "Cover: Not every dip in an uptrend means the same thing, with drawn shallow dip and deep dip diagrams side by side",
+    "Slide 2: what a pullback is, drawn candles showing push up, pullback, next push, and prior swing low",
+    "Slide 3: shallow pullback drawn candles giving back a small part of the push far above the prior swing low",
+    "Slide 4: deep pullback drawn candles giving back most of the push close to the prior swing low",
+    "Slide 5: side by side comparison of shallow vs deep pullbacks across depth, candle shape, and volume",
+    "Slide 6: checklist of three questions before judging a pullback; compare the dip to the push before it"
+  ]
+}
