@@ -1,0 +1,25 @@
+{
+  "type": "carousel",
+  "files": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png"
+  ],
+  "caption": "An inside bar is a pause, not a direction.\n\nWhen a candle stays completely inside the high and low of the candle before it, all it really tells you is that the range shrank. Neither side pushed past the prior extremes.\n\nWhere people get tripped up is treating every inside bar like a forecast on its own. Context does most of the work:\n1. After a clean trending push, a quiet inside bar is often just price catching its breath without giving much back.\n2. Inside a flat messy range, it is usually just more sideways noise, and quick pokes out of the range tend to snap back.\n3. When two or three bars coil tighter inside the same mother bar, the compression is much clearer than a random single bar.\n\nThere is no need to guess which way it breaks while price is still stuck inside the prior range. Check the broader trend, watch if the range is actually tightening, and wait for a real close outside.\n\nSave this for your next chart review. Do you look for single inside bars or tighter multi-bar coils?\n\n#insidebar #priceaction #chartreading #technicalanalysis #tradingprocess",
+  "publish_at": "2026-12-22 20:00",
+  "platforms": [
+    "facebook",
+    "instagram"
+  ],
+  "alt": [
+    "Cover: An inside bar is a pause, not a direction, with drawn candles showing a mother bar and a smaller inside bar between its high and low",
+    "Slide 2: three cards explaining what an inside bar shows: range shrinks, pause not a forecast, and context decides",
+    "Slide 3: side by side drawn candle charts comparing an inside bar in a clean uptrend versus inside a messy sideways range",
+    "Slide 4: drawn candle chart showing a coiled cluster of three narrower inside bars tucked inside one mother bar",
+    "Slide 5: three common mistakes when reading inside bars: guessing early, ignoring mother bar size, and missing the bigger swing",
+    "Slide 6: three-question checklist before reading an inside bar: broader trend, tighter range, and actual close outside"
+  ]
+}
