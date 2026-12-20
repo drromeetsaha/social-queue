@@ -1,0 +1,25 @@
+{
+  "type": "carousel",
+  "files": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png"
+  ],
+  "caption": "Expiry and the close: 4 things that still get mixed up.\n\nThe F&O session now runs later, and a few old timing rules got mixed together.\n\n1. F&O does not stop at 3:30 pm. The normal market now runs till 3:45 pm for stock and index F&O. Only the expiring index contracts stop at 3:30 pm, and only on their expiry day.\n\n2. An index expiry is not settled at the 3:30 pm close. Settlement uses the index value calculated from the VWAP of its constituent stocks between 3:00 and 3:30 pm in the cash market.\n\n3. A stock future is not settled at the stock's closing price. Settlement is the VWAP of the underlying stock from 3:00 to 3:30 pm, across all stock exchanges.\n\n4. Futures price bands are not the same all day. From 3:30 to 3:45 pm the futures band is plus or minus 3% around a reference price, which is the futures VWAP between 3:15 and 3:30 pm. Options bands do not change.\n\nOne more split worth keeping straight. The daily close now uses the VWAP of 3:15 to 3:45 pm, while expiry settlement still looks at 3:00 to 3:30 pm. Two different windows.\n\n#FnO #tradingprocess #chartreading #technicalanalysis",
+  "publish_at": "2026-12-23 20:00",
+  "platforms": [
+    "facebook",
+    "instagram"
+  ],
+  "alt": [
+    "Cover: Expiry and the close, 4 things that still get mixed up, with a timeline showing the settlement window from 3:00 to 3:30 and the daily close window from 3:15 to 3:45",
+    "Slide 2: myth that F&O stops trading at 3:30 pm, and the rule that the normal market runs till 3:45 pm, except expiring index contracts on their expiry day",
+    "Slide 3: myth that an index expiry settles at the 3:30 pm close, and the rule that settlement uses the VWAP of constituent stocks from 3:00 to 3:30 pm",
+    "Slide 4: myth that a stock future settles at the closing price, and the rule that settlement is the VWAP of the underlying from 3:00 to 3:30 pm",
+    "Slide 5: myth that futures price bands work the same all day, and the rule for the plus or minus 3% band from 3:30 to 3:45 pm",
+    "Slide 6: daily close uses VWAP from 3:15 to 3:45 pm, expiry settlement looks at 3:00 to 3:30 pm, plus a note on the futures pre-open"
+  ]
+}
