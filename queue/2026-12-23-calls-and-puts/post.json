@@ -1,0 +1,25 @@
+{
+  "type": "carousel",
+  "files": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png"
+  ],
+  "caption": "Calls and puts are two different rights.\n\nA call gives the buyer the right to buy the underlying at the strike price. A put gives the buyer the right to sell the underlying at the strike price.\n\nIn both cases it is a right, not a duty. The buyer pays a premium to get it. In India, index and stock options are European style, so the right is used only on expiry day.\n\nA put is not the same as short selling. It is a right to sell at a set price, not a sale itself.\n\nTwo sides to every option: the buyer pays the premium and gets a right. The seller receives the premium and takes an obligation.\n\nStrike and premium are not the same thing. The strike is the price written into the contract. The premium is the price of the option itself, and it moves with the market while the strike stays the same.\n\nFour words to keep straight: call, put, strike, premium.\n\n#optionsbasics #FnO #tradingbasics #chartreading\n",
+  "publish_at": "2026-12-23 13:30",
+  "platforms": [
+    "facebook",
+    "instagram"
+  ],
+  "alt": [
+    "Cover: Calls and puts are two different rights, with a call card and a put card around a strike line",
+    "Slide 2: a call is the right to buy at the strike: right not duty, fixed strike, premium is the cost, European style note",
+    "Slide 3: a put is the right to sell at the strike, and a put is not the same as short selling",
+    "Slide 4: option buyer pays the premium and gets a right, option seller receives the premium and takes an obligation",
+    "Slide 5: strike price versus premium, two different prices",
+    "Slide 6: four words: call, put, strike, premium"
+  ]
+}
