@@ -1,0 +1,25 @@
+{
+  "type": "carousel",
+  "files": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png"
+  ],
+  "caption": "Market order or limit order?\n\nSame trade idea, two different instructions to the exchange.\n\nA market order puts speed first. It fills against the best prices sitting in the order book. It does not name a price, so the fill can land a bit away from the last traded price, more so when the book is thin.\n\nA limit order puts price first. It trades only at the price you name, or better. If the market never reaches that price, it sits in the book and can expire unfilled.\n\nSide by side:\nMarket: no price named, usually fills right away, fill price can differ, main risk is slippage.\nLimit: price named, fills only if the price is there, fill price known in advance, main risk is no fill.\n\nPartial fills: if only part of the quantity is available at the limit price, that part fills and the rest keeps waiting.\n\nBefore you place it, check the order ticket: order type, price if it is a limit, quantity, and validity.\n\n#tradingbasics #ordertypes #stockmarketindia #chartreading\n",
+  "publish_at": "2026-12-21 13:30",
+  "platforms": [
+    "facebook",
+    "instagram"
+  ],
+  "alt": [
+    "Cover: Market order or limit order? Two cards over simple order book ladders, market takes the best offer, limit waits at its own price",
+    "Slide 2: a market order fills against the best prices in the book, with a busy order book and a thin order book compared",
+    "Slide 3: a limit order names a price, can wait, and may not fill",
+    "Slide 4: comparison grid of market and limit orders on price named, fills right away, fill price and main risk",
+    "Slide 5: partial fills, an order for 100 shares with 60 filled and 40 waiting",
+    "Slide 6: order ticket checklist: order type, price if limit, quantity, validity"
+  ]
+}
