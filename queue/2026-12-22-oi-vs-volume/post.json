@@ -1,0 +1,25 @@
+{
+  "type": "carousel",
+  "files": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png"
+  ],
+  "caption": "Volume and open interest count different things.\n\nVolume counts contracts that changed hands during the period. Every trade adds to it, and it resets each period.\n\nOpen interest counts contracts that still exist and have not been closed or expired. It is a running total that carries over from one day to the next.\n\nEvery trade adds to volume, but open interest depends on who trades:\n1. Both sides open new positions: open interest goes up.\n2. Both sides close old positions: open interest goes down.\n3. One opens, the other closes: open interest stays the same.\n\nMyth: a busy day means open interest must have gone up.\nFact: volume can be high while open interest falls, if many positions are being closed. Near expiry, a lot of volume is often just positions being closed or rolled.\n\nWhen you see the two together, ask which number you are looking at, whether OI rose or fell, whether expiry is close, and what price does alongside.\n\n#FnO #openinterest #tradingbasics #chartreading\n",
+  "publish_at": "2026-12-22 13:30",
+  "platforms": [
+    "facebook",
+    "instagram"
+  ],
+  "alt": [
+    "Cover: Volume and open interest count different things, with a volume card and an open interest card",
+    "Slide 2: volume counts contracts traded, resets each period, with volume bars",
+    "Slide 3: open interest counts contracts still open: two sides, stays open until closed, running total",
+    "Slide 4: three cases of one trade and what each does to open interest: up, down, no change",
+    "Slide 5: myth that a busy day means open interest went up, and the fact that volume can be high while open interest falls",
+    "Slide 6: four questions when reading volume and open interest together"
+  ]
+}
