@@ -1,0 +1,15 @@
+{
+  "type": "reel",
+  "files": [
+    "chart-scale.mp4"
+  ],
+  "publish_at": "2026-12-23 08:30",
+  "platforms": [
+    "facebook",
+    "instagram"
+  ],
+  "caption": "Same price path, two scales, two very different looking charts.\n\nOn a linear scale, equal price steps get equal space. So 100 to 200 takes the same height as 200 to 300. Both are +100.\n\nOn a log scale, equal percent steps get equal space. So 100 to 200 takes the same height as 200 to 400. Both are +100%.\n\nThat is why a long climb on a linear chart can look like it suddenly sped up near the end. The percent pace may be about the same, the bigger numbers just take up more room. Switch to log and those later swings shrink back to a size closer to the early ones.\n\nNeither scale is the right one. Linear tells you how many points something moved. Log tells you how big the move was in percent. They answer different questions.\n\nSo before comparing slopes, I always check which scale the chart is on. Takes two seconds and saves a lot of wrong reading.\n\n#chartreading #technicalanalysis #logscale #tradingeducation #learncharts",
+  "alt": [
+    "Animated drawn charts on a sand background show the same rising line on a linear scale in olive and a log scale in burnt sienna, with brackets marking equal steps of +100 and +100% on each axis."
+  ]
+}
