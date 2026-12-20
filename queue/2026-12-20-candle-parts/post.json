@@ -1,0 +1,25 @@
+{
+  "type": "carousel",
+  "files": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png"
+  ],
+  "caption": "One candle, four prices.\n\nEvery candle carries the same four numbers: open, high, low and close.\n\nThe body runs from open to close. A green body means the close ended above the open. A red body means it ended below. A tiny body means open and close ended almost the same.\n\nThe wicks show where price went and came back. A long upper wick means price traded well above the body and slipped back before the close. A long lower wick is the mirror of that.\n\nWhat a candle hides: the path inside it. Price can go up first and then fall back, or go down first and then climb, and still print the same candle.\n\nNext time you read a candle, ask:\n1. Where did it open and close?\n2. How far did the wicks reach?\n3. What came before it?\n4. Which timeframe is this?\n\n#chartreading #candlesticks #technicalanalysis #priceaction\n",
+  "publish_at": "2026-12-20 13:30",
+  "platforms": [
+    "facebook",
+    "instagram"
+  ],
+  "alt": [
+    "Cover: One candle, four prices, with a green candle labelled high, close, open and low",
+    "Slide 2: the body runs from open to close, shown with a green candle and a red candle",
+    "Slide 3: a long upper wick and a long lower wick, each showing where price went and came back before the close",
+    "Slide 4: candle colour compares close with open: green, red, and a tiny body",
+    "Slide 5: two different price paths inside one period that can print the same candle",
+    "Slide 6: four questions for reading a candle: open and close, wick reach, what came before, timeframe"
+  ]
+}
