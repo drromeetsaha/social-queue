@@ -1,0 +1,25 @@
+{
+  "type": "carousel",
+  "files": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png"
+  ],
+  "caption": "Heikin Ashi candles are averages, not real prices.\n\nSame data, smoother picture. But every value on a Heikin Ashi candle is calculated.\n\nClose: average of open, high, low and close.\nOpen: midpoint of the previous Heikin Ashi open and close.\nHigh: the highest of the high, the HA open and the HA close.\nLow: the lowest of the low, the HA open and the HA close.\n\nBecause each candle uses averages, small back and forth moves get blended together. Runs of same colour candles often look longer and cleaner, which can make a trend easier to see at a glance.\n\nThe trade-off: gaps often disappear, and turns show up a bit later than on regular candles.\n\nMyth: the price shown on a Heikin Ashi candle is the price that traded.\nFact: it is an average. To check the real open, high, low or close, look at regular candles.\n\nUsing it without getting confused: know which chart you are on, check real prices on regular candles, expect some lag, and look for gaps separately.\n\n#heikinashi #chartreading #candlesticks #technicalanalysis\n",
+  "publish_at": "2026-12-24 20:00",
+  "platforms": [
+    "facebook",
+    "instagram"
+  ],
+  "alt": [
+    "Cover: Heikin Ashi candles are averages, not real prices, with regular candles above and Heikin Ashi candles below",
+    "Slide 2: how each Heikin Ashi value is calculated: close, open, high and low",
+    "Slide 3: Heikin Ashi smooths small swings, with a smoothed candle chart",
+    "Slide 4: side by side grid of regular candles and Heikin Ashi on prices, noise, gaps and reaction",
+    "Slide 5: myth that Heikin Ashi prices are traded prices, and the fact that they are averages",
+    "Slide 6: four checks for using Heikin Ashi without getting confused"
+  ]
+}
