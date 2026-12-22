@@ -1,0 +1,25 @@
+{
+  "type": "carousel",
+  "files": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png"
+  ],
+  "caption": "RSI compares recent gains with recent losses.\n\nIt gives one number from 0 to 100.\n\nHow it works: look back over a set number of periods, often 14. Up moves are gains, down moves are losses. Find the average gain and the average loss, then compare them. If gains are much bigger, RSI sits high. If losses are bigger, it sits low.\n\nReading the scale:\nNear 70 or above: recent average gains were much larger than recent average losses.\nAround 50: recent gains and losses were about the same size.\nNear 30 or below: recent average losses were much larger.\n\nMyth: RSI above 70 means price is about to reverse.\nFact: in a strong uptrend, RSI can stay above 70 for a long stretch. A high reading says gains have been large, not that they must stop. The same goes for readings below 30 in a strong downtrend.\n\nLimits: it looks backward, settings change it, and it ignores news, gaps and volume.\n\nBefore you read an RSI number, ask about the trend around it, the lookback, whether it is staying high or low, and what price itself shows.\n\n#rsi #indicators #chartreading #technicalanalysis\n",
+  "publish_at": "2026-12-25 20:00",
+  "platforms": [
+    "facebook",
+    "instagram"
+  ],
+  "alt": [
+    "Cover: RSI compares recent gains with recent losses, with a synthetic price chart and an RSI panel marked 70, 50 and 30",
+    "Slide 2: how RSI works in three steps: split the moves, average them, compare them",
+    "Slide 3: reading the 0 to 100 scale: near 70 or above, around 50, near 30 or below",
+    "Slide 4: myth that RSI above 70 means a reversal, and the fact that RSI can stay high in a strong uptrend",
+    "Slide 5: limits of RSI: looks backward, settings change it, ignores why",
+    "Slide 6: four questions before reading an RSI number"
+  ]
+}
