@@ -1,0 +1,25 @@
+{
+  "type": "carousel",
+  "files": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png"
+  ],
+  "caption": "Bollinger bands show how wide price has been swinging.\n\nThere are three lines.\nMiddle band: a moving average of recent closes, often 20 periods.\nUpper band: the middle band plus a set number of standard deviations, often 2.\nLower band: the middle band minus the same amount.\n\nStandard deviation measures spread. When closes sit near their average, the spread is small and the bands are narrow. When closes sit far from their average, the spread is large and the bands are wide.\n\nSo band width changes over time: wide, then narrow, then wide again.\n\nMyth: price touching the upper band means it has to turn down.\nFact: in a strong trend, price can ride along one band for a while. A touch only says price is far from its recent average.\n\nReading Bollinger bands, ask: are the bands wide or narrow, is the width growing or shrinking, is price riding a band, and what are the settings?\n\n#bollingerbands #indicators #chartreading #technicalanalysis\n",
+  "publish_at": "2026-12-25 13:30",
+  "platforms": [
+    "facebook",
+    "instagram"
+  ],
+  "alt": [
+    "Cover: Bollinger bands show how wide price has been swinging, with a synthetic price line, middle band and outer bands, and a quiet stretch where bands narrow",
+    "Slide 2: the three lines: middle band, upper band, lower band",
+    "Slide 3: standard deviation measures spread, closes clustered versus closes spread out",
+    "Slide 4: band width over time, with a chart and band width bars",
+    "Slide 5: myth that touching the upper band means price has to turn down, and the fact that price can ride a band in a strong trend",
+    "Slide 6: four questions for reading Bollinger bands"
+  ]
+}
