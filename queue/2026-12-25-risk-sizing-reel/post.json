@@ -1,0 +1,15 @@
+{
+  "type": "reel",
+  "files": [
+    "risk-sizing.mp4"
+  ],
+  "publish_at": "2026-12-25 08:30",
+  "platforms": [
+    "facebook",
+    "instagram"
+  ],
+  "caption": "Putting the same amount of money into two charts does not mean you are taking the same risk.\n\nRisk depends on two things: how wide the invalidation distance is on the chart, and how many units you hold.\n\nIf Chart A has a tight structure where your idea is wrong just 2% away, and Chart B is jumpy with invalidation 8% away, putting equal capital in both means Chart B carries four times the risk of Chart A.\n\nThat is why position sizing works backwards. You decide how much account risk you are comfortable with first, measure the distance to where the idea is invalid, and then let that distance set the size.\n\nWider distance means smaller size. Tighter distance means you can hold more units for the exact same risk.\n\nEqual rupee size feels tidy, but equal risk size keeps one jumpy chart from wrecking a whole week.\n\n#riskmanagement #positionsizing #tradingeducation #chartreading #tradingprocess",
+  "alt": [
+    "Animated bar and chart diagrams on a warm ivory background compare equal capital versus equal risk sizing in forest green and terracotta, showing how wider invalidation distance requires smaller position size."
+  ]
+}
