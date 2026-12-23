@@ -1,0 +1,25 @@
+{
+  "type": "carousel",
+  "files": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png"
+  ],
+  "caption": "ATR measures how far price moves, not which way.\n\nATR stands for average true range.\n\nTrue range is the biggest of three distances:\n1. Today's high minus today's low.\n2. Today's high minus yesterday's close.\n3. Yesterday's close minus today's low.\n\nThe second and third matter when price gaps away from the previous close.\n\nATR averages the true range over a set number of periods, often 14. The result is in price units, like rupees, not in percent. A rising ATR means recent moves have been getting bigger. A falling ATR means they have been getting smaller.\n\nA high ATR can come from big moves up or big moves down.\n\nMyth: a rising ATR means the price is going up.\nFact: a rising ATR only means the size of recent moves is growing. Price can be rising, falling or chopping while that happens.\n\nReading ATR, ask: is it high or low for this chart, is it rising or falling, which way is price going, and what period is used?\n\n#atr #volatility #chartreading #technicalanalysis\n",
+  "publish_at": "2026-12-26 13:30",
+  "platforms": [
+    "facebook",
+    "instagram"
+  ],
+  "alt": [
+    "Cover: ATR measures how far price moves, not which way, with a quiet chart and a lively chart",
+    "Slide 2: true range is the biggest of three distances, shown with a gap up from the previous close",
+    "Slide 3: ATR is the average of true range, with true range bars and an ATR line",
+    "Slide 4: a high ATR can come from big moves up or big moves down",
+    "Slide 5: myth that a rising ATR means price is going up, and the fact that it only means moves are growing",
+    "Slide 6: four questions for reading ATR"
+  ]
+}
