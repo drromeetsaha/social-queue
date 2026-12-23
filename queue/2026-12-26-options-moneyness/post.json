@@ -1,0 +1,25 @@
+{
+  "type": "carousel",
+  "files": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png"
+  ],
+  "caption": "In the money, at the money, out of the money.\n\nMoneyness compares the underlying price with the strike. Nothing more.\n\nFor a call: underlying above the strike is in the money. Underlying below the strike is out of the money.\nFor a put: the sides swap. Underlying below the strike is in the money. Underlying above the strike is out of the money.\nWhen the underlying is near the strike, both are at the money.\n\nA made-up example: underlying at 500, strike at 480. The 480 call is in the money by 20. The 480 put is out of the money.\n\nMoneyness changes as the underlying moves. The strike of a contract stays fixed.\n\nMyth: an in the money option means the buyer is making money.\nFact: moneyness only compares the underlying with the strike. It says nothing about the premium that was paid for the option.\n\nWorking out moneyness: is it a call or a put, where is the underlying vs the strike, use the grid, and remember it can change.\n\n#optionsbasics #moneyness #FnO #tradingbasics\n",
+  "publish_at": "2026-12-26 20:00",
+  "platforms": [
+    "facebook",
+    "instagram"
+  ],
+  "alt": [
+    "Cover: In the money, at the money, out of the money, with a number line around the strike for a call option",
+    "Slide 2: grid of call and put moneyness when the underlying is above, near or below the strike",
+    "Slide 3: made-up example with underlying at 500 and strike at 480, the 480 call in the money and the 480 put out of the money",
+    "Slide 4: moneyness changes as the underlying rises or falls, while the strike stays fixed",
+    "Slide 5: myth that an in the money option means the buyer is making money, and the fact that moneyness ignores the premium paid",
+    "Slide 6: four steps for working out moneyness"
+  ]
+}
