@@ -1,0 +1,25 @@
+{
+  "type": "carousel",
+  "files": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png"
+  ],
+  "caption": "An option premium has two parts: intrinsic value and time value.\n\nIntrinsic value is the in the money amount. For a call, it is the underlying price minus the strike. For a put, it is the strike minus the underlying price. If that comes out below zero, intrinsic value is zero. So an out of the money option has no intrinsic value.\n\nTime value is what is left: premium minus intrinsic value. It is the part paid for the time left until expiry and for how much the underlying might move. An out of the money option is all time value. An at the money option is almost all time value.\n\nA made-up example: a call with strike 100, underlying at 106, premium 10. Intrinsic value is 6. Time value is 4.\n\nOther things equal, time value tends to shrink as fewer days are left. At expiry, only intrinsic value is left.\n\nSplitting a premium: is the option in the money, work out intrinsic value, subtract it from the premium, and check days to expiry.\n\n#optionsbasics #optionpremium #FnO #tradingbasics\n",
+  "publish_at": "2026-12-27 13:30",
+  "platforms": [
+    "facebook",
+    "instagram"
+  ],
+  "alt": [
+    "Cover: An option premium has two parts, a stacked bar showing intrinsic value and time value",
+    "Slide 2: intrinsic value is the in the money amount for calls and puts, and zero when out of the money",
+    "Slide 3: time value equals premium minus intrinsic value",
+    "Slide 4: made-up example, call with strike 100 and underlying at 106, premium 10, intrinsic 6, time value 4",
+    "Slide 5: time value tends to shrink as expiry gets closer, shown with three stacked bars",
+    "Slide 6: four steps for splitting a premium"
+  ]
+}
