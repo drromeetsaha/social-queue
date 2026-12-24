@@ -1,0 +1,25 @@
+{
+  "type": "carousel",
+  "files": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png"
+  ],
+  "caption": "A split can look like a crash on an old chart.\n\nIn a 1 for 2 split, the share count doubles and the price per share halves. Made-up numbers: 100 shares at 1,000 each become 200 shares at 500 each. The holding is worth about the same, before costs. Splits come in other ratios too, like 1 for 5 or 1 for 10.\n\nA bonus issue looks similar. The company gives existing holders extra shares, like 1 for 1, and the quoted price adjusts down. On an unadjusted chart, it shows up as a sudden drop.\n\nUnadjusted chart: old prices stay as they were, so a cliff appears on the split day.\nAdjusted chart: older prices are scaled down, so the chart is continuous.\n\nMyth: the price halved on split day, so holders lost half.\nFact: holders get more shares at the lower price. The value of the holding is about the same just before and just after, before costs.\n\nWhen an old chart shows a sudden drop, check if there was a split or bonus, whether the chart is adjusted, whether old levels still line up, and compare charts with the same setting.\n\n#corporateactions #chartreading #stocksplit #technicalanalysis\n",
+  "publish_at": "2026-12-27 20:00",
+  "platforms": [
+    "facebook",
+    "instagram"
+  ],
+  "alt": [
+    "Cover: A split can look like a crash on an old chart, with an unadjusted synthetic chart showing a drop on the split day",
+    "Slide 2: before and after a 1 for 2 split with made-up numbers, holding value about the same",
+    "Slide 3: a bonus issue looks similar on the chart",
+    "Slide 4: unadjusted versus adjusted chart side by side",
+    "Slide 5: myth that holders lost half on split day, and the fact that they get more shares at the lower price",
+    "Slide 6: four checks when an old chart shows a sudden drop"
+  ]
+}
