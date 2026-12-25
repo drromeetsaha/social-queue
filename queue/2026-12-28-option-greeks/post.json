@@ -1,0 +1,25 @@
+{
+  "type": "carousel",
+  "files": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png"
+  ],
+  "caption": "The option Greeks, in plain words.\n\nThe Greeks are measures of how an option price tends to react. They are sensitivities, not predictions.\n\nDelta: responds to the underlying price. How much the option price tends to move when the underlying moves a little. A call's delta usually sits between 0 and 1, puts between -1 and 0.\n\nGamma: responds to delta itself. How much delta tends to change when the underlying moves a little. Usually largest for at the money options near expiry.\n\nTheta: responds to time. How much the option price tends to change as one day passes, other things equal. For an option buyer, the time value part tends to shrink as expiry gets closer.\n\nVega: responds to implied volatility. Other things equal, a rise in implied volatility tends to lift option premiums, for calls and puts alike.\n\nWhich Greek answers which question?\nDelta: how does it react to the underlying price?\nGamma: how fast does delta itself change?\nTheta: what happens as time passes?\nVega: what happens if implied volatility changes?\n\n#optiongreeks #optionsbasics #FnO #tradingbasics\n",
+  "publish_at": "2026-12-28 20:00",
+  "platforms": [
+    "facebook",
+    "instagram"
+  ],
+  "alt": [
+    "Cover: The option Greeks in plain words, four cards for delta, gamma, theta and vega",
+    "Slide 2: delta responds to the underlying price, with ranges for calls and puts",
+    "Slide 3: gamma measures how much delta itself changes",
+    "Slide 4: theta describes how the option price tends to change as time passes",
+    "Slide 5: vega responds to implied volatility",
+    "Slide 6: which Greek answers which question"
+  ]
+}
