@@ -1,0 +1,25 @@
+{
+  "type": "carousel",
+  "files": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png"
+  ],
+  "caption": "Futures and options: obligation vs right.\n\nA future binds both sides. The buyer and the seller both have to settle the contract. Gains and losses are settled every day while the position is open, which is called marking to market. Both sides put up margin, a deposit held against the position.\n\nAn option splits right and duty. The buyer pays the premium and gets a right. The seller receives the premium, takes an obligation, and puts up margin.\n\nSide by side:\nObligation: futures, both sides. Options, seller only.\nRight: futures, none. Options, the buyer has the right.\nUpfront: futures, margin from both sides. Options, premium from the buyer.\nDaily settlement: futures yes, options no.\n\nThe shape of the payoff is different too. A futures buyer moves in a straight line with the underlying. A call option buyer falls only to the premium paid, then rises once past the strike.\n\nTelling them apart: who is obliged, who has a right, what is paid upfront, and is it settled daily?\n\n#FnO #futures #optionsbasics #tradingbasics\n",
+  "publish_at": "2026-12-28 13:30",
+  "platforms": [
+    "facebook",
+    "instagram"
+  ],
+  "alt": [
+    "Cover: Futures and options, obligation vs right, with a futures card and an options card",
+    "Slide 2: a future binds both sides: both obliged, marked to market, margin",
+    "Slide 3: an option splits right and duty between buyer and seller",
+    "Slide 4: side by side grid of futures and options on obligation, right, upfront cost and daily settlement",
+    "Slide 5: payoff shapes, futures buyer straight line versus call option buyer with a flat part",
+    "Slide 6: four questions for telling futures and options apart"
+  ]
+}
