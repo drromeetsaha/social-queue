@@ -1,0 +1,25 @@
+{
+  "type": "carousel",
+  "files": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png"
+  ],
+  "caption": "Engulfing candles: what the pair shows, why place matters, where it fails.\n\nAn engulfing pair is a small candle followed by a larger one. The body of the second candle covers the whole body of the first, and the two close in opposite directions.\n\nWhy place matters: the same shape after a clear move, or near an area where price has paused before, says more than the same shape inside a sideways drift.\n\nWhere it fails: a pair is only two candles. Price can carry on the earlier way right after it. A second candle that barely covers the first is weak, and on very short timeframes such pairs appear by chance.\n\nThree questions: Does the body of candle 2 cover the body of candle 1? Was there a clear move before it? Is it near an area that matters on the chart?\n\nAll candles shown are synthetic and made for teaching.\n\n#candlesticks #technicalanalysis #pricepatterns #tradingbasics\n",
+  "publish_at": "2026-12-29 13:30",
+  "platforms": [
+    "facebook",
+    "instagram"
+  ],
+  "alt": [
+    "Cover: a bullish and a bearish engulfing pair drawn with synthetic candles",
+    "Slide 2: the second candle body covers the body of the first, with a marked diagram",
+    "Slide 3: the same pair after a fall and inside a sideways drift, to show context",
+    "Slide 4: three cards on where the pair fails",
+    "Slide 5: a three question checklist for engulfing pairs",
+    "Slide 6: myth versus fact cards on engulfing candles"
+  ]
+}
