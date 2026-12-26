@@ -1,0 +1,25 @@
+{
+  "type": "carousel",
+  "files": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png"
+  ],
+  "caption": "VWAP: the volume weighted average price of the session. What it measures and what it does not.\n\nVWAP adds up price times volume for every trade of the session and divides by the total volume. A price where many shares traded counts more than a price where few traded.\n\nIt starts fresh each session and builds up through the day. Because it is built from trades that already happened, it lags, and it is steadier later in the session than early on.\n\nWhat it does not show: it is not a forecast and not a long term average. Price can stay on one side of it all session.\n\nThree questions: Which session does the line cover? Is there enough volume to make it steady? Am I using it as a reference, not a promise?\n\nAll numbers and charts shown are made up for teaching.\n\n#vwap #technicalanalysis #tradingbasics #intraday #learning\n",
+  "publish_at": "2026-12-29 20:00",
+  "platforms": [
+    "facebook",
+    "instagram"
+  ],
+  "alt": [
+    "Cover: a made-up price line, a VWAP line and volume bars for one session",
+    "Slide 2: the VWAP idea with a small made-up example of price times volume divided by volume",
+    "Slide 3: the VWAP line following price slowly on a made-up session chart",
+    "Slide 4: three cards on what VWAP does not show",
+    "Slide 5: a three question checklist for reading VWAP",
+    "Slide 6: myth versus fact cards on VWAP"
+  ]
+}
