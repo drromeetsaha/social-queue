@@ -1,0 +1,15 @@
+{
+  "type": "reel",
+  "files": [
+    "liquidity-spread.mp4"
+  ],
+  "publish_at": "2026-12-29 08:30",
+  "platforms": [
+    "facebook",
+    "instagram"
+  ],
+  "caption": "The last traded price on a chart is not always the price you actually get.\n\nEvery order book has two sides: buyers waiting on the bid, and sellers waiting on the ask. The gap between them is the spread.\n\nIn a liquid market, the spread is tiny and there is plenty of size sitting at each step. Orders fill close to the screen price.\n\nIn a thin market, the spread is wide and the steps are sparse. If you send an urgent market order, it eats through multiple price levels just to get filled. That extra cost is slippage.\n\nSlippage does not show up as a brokerage line item, so people ignore it. Yet over dozens of trades, wide spreads quietly drain a strategy.\n\nChecking the order book depth takes two seconds. If the book is thin, a limit order or simply skipping the chart saves real friction.\n\n#liquidity #orderbook #slippage #tradingeducation #marketmechanics",
+  "alt": [
+    "Animated order book ladder diagrams on a midnight teal background in lime and peach compare a tight liquid bid-ask spread against a wide thin order book and show how market orders incur slippage."
+  ]
+}
