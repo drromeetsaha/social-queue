@@ -1,0 +1,25 @@
+{
+  "type": "carousel",
+  "files": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png"
+  ],
+  "caption": "Fibonacci retracement levels: a measuring ruler for pullbacks, not a law.\n\nYou pick a swing low and a swing high, draw the tool across that move, and read where the pullback sits. The common marks are 23.6%, 38.2%, 50% and 61.8%.\n\nIt describes how deep a pullback is, as a share of the earlier move. Price may pause near a level or go straight through it.\n\nWhere it fails: with many levels on a chart, price is always near one. Two people can pick different swings and get different levels. Nothing forces price to respect a ratio.\n\nThree questions: Is the swing clear? Does anything else on the chart agree? Am I describing depth or hoping for a stop?\n\nThe charts shown are made up for teaching.\n\n#fibonacci #technicalanalysis #pullbacks #tradingbasics #learning\n",
+  "publish_at": "2026-12-30 20:00",
+  "platforms": [
+    "facebook",
+    "instagram"
+  ],
+  "alt": [
+    "Cover: a made-up rise and pullback with a Fibonacci ruler drawn as dashed lines",
+    "Slide 2: three steps to draw the ruler, with two cards",
+    "Slide 3: the ruler with a pullback pausing at one level and passing through another",
+    "Slide 4: three cards on where Fibonacci levels fail",
+    "Slide 5: a three question checklist before drawing the ruler",
+    "Slide 6: myth versus fact cards on Fibonacci levels"
+  ]
+}
