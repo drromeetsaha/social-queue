@@ -1,0 +1,25 @@
+{
+  "type": "carousel",
+  "files": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png"
+  ],
+  "caption": "MACD: two averages, their difference, the signal line and the bars.\n\nStep 1: a fast average and a slow average of price. Their difference is the MACD line.\nStep 2: a smoothed average of the MACD line gives the signal line.\nStep 3: the bars show the gap between the MACD line and the signal line.\n\nEvery part is built from prices that already happened. So MACD follows price, it does not lead it. In a sideways market the lines can cross again and again, and different settings give a different picture.\n\nThree questions: Which lengths are used? Is price trending or sideways? What does the indicator add beyond price?\n\nAll prices in the pictures are made up for teaching.\n\n#macd #technicalanalysis #indicators #tradingbasics #learning\n",
+  "publish_at": "2026-12-30 13:30",
+  "platforms": [
+    "facebook",
+    "instagram"
+  ],
+  "alt": [
+    "Cover: a made-up price line with a fast and a slow average, and MACD bars below",
+    "Slide 2: the three parts of MACD explained step by step",
+    "Slide 3: MACD line, signal line and bars around a zero line on a made-up chart",
+    "Slide 4: three cards saying MACD is built from past price",
+    "Slide 5: a three question checklist for reading MACD",
+    "Slide 6: myth versus fact cards on MACD"
+  ]
+}
