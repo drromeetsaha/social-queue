@@ -1,0 +1,25 @@
+{
+  "type": "carousel",
+  "files": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png"
+  ],
+  "caption": "Intraday versus delivery: the general differences.\n\nHolding period: an intraday position is closed within the day. A delivery position is kept after the day ends.\nMoney blocked: intraday positions often need only part of the value held, while delivery usually needs the full value. Rules can vary.\nSettlement: delivery moves shares into your account after settlement. Intraday trades cancel out, so no shares move.\nCosts: the charges can differ between the two, and the rates can vary. More trades mean more charges.\n\nLess money blocked does not mean less exposure. Read your broker's charge list instead of assuming.\n\nRules can vary, so check how your own account works.\n\n#tradingbasics #intraday #delivery #investing101 #learning\n",
+  "publish_at": "2027-01-02 20:00",
+  "platforms": [
+    "facebook",
+    "instagram"
+  ],
+  "alt": [
+    "Cover: two timelines, a short one for an intraday trade and a long one for a delivery trade",
+    "Slide 2: intraday closed within one day and delivery kept after the day, with two cards",
+    "Slide 3: three cards on money blocked for intraday and delivery trades",
+    "Slide 4: three cards on settlement for delivery and intraday trades",
+    "Slide 5: three cards on costs, saying charges can differ and rates can vary",
+    "Slide 6: myth versus fact cards on intraday and delivery trades"
+  ]
+}
