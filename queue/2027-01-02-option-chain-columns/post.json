@@ -1,0 +1,25 @@
+{
+  "type": "carousel",
+  "files": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png"
+  ],
+  "caption": "Reading an option chain: strike, premium, volume, open interest, bid and ask.\n\nStrike: the fixed price written into the contract. Each row is one strike.\nPremium: the price of the contract itself.\nVolume: contracts traded so far in the session.\nOpen interest: contracts still open, carried over from day to day.\nBid: the highest price a buyer is offering. Ask: the lowest price a seller is accepting.\n\nA wide gap between bid and ask makes trading cost more, and it tends to be wider where few contracts trade.\n\nThree questions: Is there activity? How wide is the gap? Which expiry does the chain belong to?\n\nAll numbers in the pictures are made up for teaching.\n\n#optionchain #options #tradingbasics #learning #optionsbasics\n",
+  "publish_at": "2027-01-02 13:30",
+  "platforms": [
+    "facebook",
+    "instagram"
+  ],
+  "alt": [
+    "Cover: a made-up option chain table with six columns and four rows",
+    "Slide 2: the strike and premium columns highlighted in the made-up table",
+    "Slide 3: the open interest column highlighted in the made-up table, with volume explained",
+    "Slide 4: the bid column highlighted, with cards on bid, ask and the gap",
+    "Slide 5: a three question checklist for reading an option chain row",
+    "Slide 6: myth versus fact cards on option chains"
+  ]
+}
