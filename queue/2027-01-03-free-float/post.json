@@ -1,0 +1,25 @@
+{
+  "type": "carousel",
+  "files": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png"
+  ],
+  "caption": "Free float: total shares versus the shares actually available to trade.\n\nTotal shares are all the shares that exist. Free float is the part that ordinary buyers and sellers can trade. Shares kept by founders, governments or long term holders are usually left out.\n\nWhy it matters: with a small float, the same order uses up more of what is available, so price can move more and the gap between bid and ask can widen.\n\nWhat it does not tell you: a small float does not say which way price will go, and the float changes over time. Providers may also define it differently.\n\nThree questions: How big is the float compared with total shares? How much trades on a normal day? How wide is the bid and ask gap?\n\nAll numbers are made up for teaching.\n\n#freefloat #marketbasics #shares #investing101 #learning\n",
+  "publish_at": "2027-01-03 20:00",
+  "platforms": [
+    "facebook",
+    "instagram"
+  ],
+  "alt": [
+    "Cover: a bar for a made-up company split into locked shares and free float shares",
+    "Slide 2: examples of holdings that are usually left out of the free float",
+    "Slide 3: two bars showing the same order as 1% of a large float and 20% of a small float",
+    "Slide 4: three cards saying float is a count, not a view",
+    "Slide 5: a three question checklist about free float",
+    "Slide 6: myth versus fact cards on free float"
+  ]
+}
