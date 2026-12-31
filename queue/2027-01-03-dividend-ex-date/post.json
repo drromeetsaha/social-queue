@@ -1,0 +1,25 @@
+{
+  "type": "carousel",
+  "files": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png"
+  ],
+  "caption": "Dividend dates: announcement, ex date, record date, payment, and why price can adjust on the ex date.\n\n1. Announcement: the company declares the dividend and sets the dates.\n2. Ex date: from this date a new buyer does not receive the declared dividend.\n3. Record date: the company checks who holds the shares. With next day settlement, it is often the same day as the ex date.\n4. Payment: the money is credited. The gap between dates can vary.\n\nOn the ex date, price can adjust because cash is leaving the company. With made-up numbers: a price of 100 and a declared dividend of 4 could open near 96, other things equal. Other news and trading also move price, so the change is not exact.\n\nThree questions: What is the ex date? Did price adjust? When is payment?\n\nAll numbers are made up for teaching.\n\n#dividends #exdate #marketbasics #investing101 #learning\n",
+  "publish_at": "2027-01-03 13:30",
+  "platforms": [
+    "facebook",
+    "instagram"
+  ],
+  "alt": [
+    "Cover: a four step timeline of announcement, ex date, record date and payment",
+    "Slide 2: the timeline with the announcement step highlighted, and two cards",
+    "Slide 3: made-up numbers showing a price of 100, a dividend of 4 and a price near 96 on the ex date",
+    "Slide 4: the timeline with the record date highlighted, and three cards on record date and payment",
+    "Slide 5: a three question checklist about dividends",
+    "Slide 6: myth versus fact cards on dividend dates"
+  ]
+}
