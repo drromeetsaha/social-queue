@@ -1,0 +1,25 @@
+{
+  "type": "carousel",
+  "files": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png"
+  ],
+  "caption": "Outside bar: a candle whose range covers the previous bar on both sides.\n\nIts high is above the previous high and its low is below the previous low. Both must happen in the same bar.\n\nExample: the previous bar has a high of 52 and a low of 48, a range of 4. The next bar has a high of 54 and a low of 46, a range of 8. 54 is above 52 and 46 is below 48, so it is an outside bar.\n\nWhere it closed, near the high or near the low, describes who held the end of the bar. It does not say what price will do next.\n\nAll numbers are made up for teaching.\n\n#outsidebar #candlesticks #pricebars #chartreading #learning\n",
+  "publish_at": "2027-01-04 20:00",
+  "platforms": [
+    "facebook",
+    "instagram"
+  ],
+  "alt": [
+    "Cover: made-up candles with an outside bar covering the previous bar's high and low, shown with dashed lines",
+    "Slide 2: two bars, the previous bar with high 52 and low 48 and a larger outside bar",
+    "Slide 3: two outside bars, one closing near its high and one closing near its low",
+    "Slide 4: a table with the high, low and range of a previous bar and an outside bar",
+    "Slide 5: three cards on the limits of an outside bar",
+    "Slide 6: myth versus fact cards on outside bars"
+  ]
+}
