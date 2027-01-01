@@ -1,0 +1,25 @@
+{
+  "type": "carousel",
+  "files": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png"
+  ],
+  "caption": "Hammer and hanging man: the same candle shape in two different places.\n\nBoth have a small body near the top and a long lower shadow. A common rule of thumb says the shadow is at least twice the body, though guides differ.\n\nAfter a fall, the shape is called a hammer. After a rise, it is called a hanging man.\n\nExample: open 102, high 103.5, low 95, close 103. The body is 1 and the lower shadow is 7, so the shadow is 7 times the body.\n\nLimits: a single candle describes one session only. Look at the trend before it, and at the next candle.\n\nAll numbers are made up for teaching.\n\n#candlesticks #hammer #hangingman #chartreading #learning\n",
+  "publish_at": "2027-01-04 13:30",
+  "platforms": [
+    "facebook",
+    "instagram"
+  ],
+  "alt": [
+    "Cover: two made-up candle groups, a hammer after a fall and a hanging man after a rise, with the same shape",
+    "Slide 2: a candle with a small body and a long lower shadow, labelled with its parts",
+    "Slide 3: the same candle shape after a fall and after a rise, called hammer and hanging man",
+    "Slide 4: a table with open 102, high 103.5, low 95, close 103 and the body and shadow worked out",
+    "Slide 5: three cards saying a shape is a clue, not an answer",
+    "Slide 6: myth versus fact cards on hammer and hanging man"
+  ]
+}
