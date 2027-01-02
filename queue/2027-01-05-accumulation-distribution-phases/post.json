@@ -1,0 +1,25 @@
+{
+  "type": "carousel",
+  "files": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png"
+  ],
+  "caption": "Accumulation and distribution: two names for sideways ranges.\n\nAccumulation is a sideways range after a fall, where more buyers than before are taking shares from sellers. Distribution is a sideways range after a rise, where holders are handing shares to new buyers.\n\nBoth are judged only afterwards. A range is called accumulation if price later leaves it upward, and distribution if price later leaves it downward.\n\nExample: a fall from 130 to 100, then a range between 100 and 110. The range is 10 wide, a third of the 30 point fall.\n\nA range can end either way, and the label does not tell you which.\n\nAll numbers are made up for teaching.\n\n#accumulation #distribution #marketphases #chartreading #learning\n",
+  "publish_at": "2027-01-05 20:00",
+  "platforms": [
+    "facebook",
+    "instagram"
+  ],
+  "alt": [
+    "Cover: a made-up price line with a fall, a sideways range, a rise, a second range and a fall, with the ranges shaded",
+    "Slide 2: the first sideways range after a fall, labelled as accumulation",
+    "Slide 3: the second sideways range after a rise, labelled as distribution",
+    "Slide 4: a table with a 30 point fall and a 10 point wide range",
+    "Slide 5: three cards on why the names are given in hindsight",
+    "Slide 6: myth versus fact cards on accumulation and distribution"
+  ]
+}
